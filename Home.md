@@ -1,6 +1,6 @@
 ## Content
 * Wordpress
-    * [Manage Page]()
+    * [Manage Page](https://github.com/10quality/wpmvc-addon-license-key/wiki/Manage-page)
 * For Developer
     * [Setup & Configuration](https://github.com/10quality/wpmvc-addon-license-key/wiki/Setup)
     * Restriction

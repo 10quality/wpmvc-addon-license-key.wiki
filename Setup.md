@@ -1,4 +1,4 @@
-This **addon ** will transforms your Wordpress MVC project into a licensed product in seconds.
+This **addon** will transforms your Wordpress MVC project into a licensed product in seconds.
 
 ## Requirements
 * Wordpress MVC >= 1.0.0

@@ -1,7 +1,7 @@
 ## Content
-* Customer
+* Wordpress
     * [Manage Page]()
-* Developer
+* For Developer
     * [Setup & Configuration](https://github.com/10quality/wpmvc-addon-license-key/wiki/Setup)
     * Restriction
         * [Fully Licensed](https://github.com/10quality/wpmvc-addon-license-key/wiki/DEV:-Fully-Licensed)

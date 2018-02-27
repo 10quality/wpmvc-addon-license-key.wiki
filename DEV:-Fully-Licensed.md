@@ -1,6 +1,6 @@
 **TAG: FOR DEVELOPER**
 
-A fully licensed product will restrict the entire project unless a license key is activated.
+A fully licensed product will restrict the entire software unless a license key is activated.
 
 ## Code Setup
 

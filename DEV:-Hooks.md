@@ -1,3 +1,5 @@
+**TAG: FOR DEVELOPER**
+
 Available hooks for customization:
 
 ## action:addon_license_key_after_manage_page_{REFERENCE}

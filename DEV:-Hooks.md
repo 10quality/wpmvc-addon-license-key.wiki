@@ -6,4 +6,4 @@ Used to display HTML content below the license key activation/deactivation panel
 ```php
 add_action( 'addon_license_key_after_manage_page_'.$ref, 'my_action' )
 ```
-Replace `$ref` with the namespace (in lowercase) for plugins or the word **theme** when for themes.
+Replace `$ref` with the namespace (in lowercase) for plugins or the word **theme** for themes.

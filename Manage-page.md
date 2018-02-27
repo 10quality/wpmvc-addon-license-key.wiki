@@ -1,5 +1,7 @@
 This addon will provide your project with a wordpress **manage page** so your users can manage their license key activations.
 
+![Manage page](https://image.ibb.co/iwi7iH/license_key_input_sample.jpg)
+
 ## On themes
 This addon will hook into the *Appearance* dashboard menu to add a new submenu called "License Key". Your customers their manage his license key from here.
 

@@ -17,6 +17,7 @@ composer require 10quality/wpmvc-addon-license-key
 At your project's configuration file `app\config\app.php`, add this to the addons list:
 ```php
     'addons' => [
+        'WPMVC\Addons\Updater\UpdaterAddon',
         'WPMVC\Addons\LicenseKey\LicenseKeyAddon',
     ],
 ```
@@ -51,3 +52,18 @@ If using this addon on plugins. Make sure to add the `base_file` setting in the 
 
     ],
 ```
+
+### For automatic updates
+Make sure to add the `root_folder` of your project in the paths list, like this:
+```php
+    'paths' => [
+
+        'base'          => __DIR__ . '/../',
+        'controllers'   => __DIR__ . '/../Controllers/',
+        'views'         => __DIR__ . '/../../assets/views/',
+        'log'           => get_wp_home_path() . './wpmvc/log',
+        'root_folder'   => 'your-projects-folder-name',
+
+    ],
+```
+If your project is located at `wp-content/plugins/my-plugin` the root folder would be `my-plugin`. If your project is located at `wp-content/themes/my-theme` the root folder would be `my-theme`. See [details](https://github.com/10quality/wpmvc-addon-updater/wiki/Setup).

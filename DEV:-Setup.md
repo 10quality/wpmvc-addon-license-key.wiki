@@ -8,7 +8,7 @@ This **addon** will transforms your Wordpress MVC project into a licensed produc
 ## Composer
 Download the addon to your project using composer command:
 ```bash
-composer require 10quality/wpmvc-addon-license-key;
+composer require 10quality/wpmvc-addon-license-key
 ```
 
 ## Configuration

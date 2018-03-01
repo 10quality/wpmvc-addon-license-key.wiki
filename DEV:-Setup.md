@@ -67,3 +67,11 @@ Make sure to add the `root_folder` of your project in the paths list, like this:
     ],
 ```
 If your project is located at `wp-content/plugins/my-plugin` the root folder would be `my-plugin`. If your project is located at `wp-content/themes/my-theme` the root folder would be `my-theme`. See [details](https://github.com/10quality/wpmvc-addon-updater/wiki/Setup).
+
+At your project's configuration file `app\config\app.php`, add these new settings:
+```php
+    'updater' => [
+        'option'   => 'WORDPRESS OPTION NAME'
+    ],
+```
+This option will be set to `true` when updated. Name it with a unique name.

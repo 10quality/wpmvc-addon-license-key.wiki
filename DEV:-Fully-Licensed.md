@@ -8,9 +8,21 @@ Change the following `use` statement at the beginning of your [Main Class](https
 ```php
 use WPMVC\Bridge;
 ```
-Replace it with this one:
+Replace it with these lines:
 ```php
+use WPMVC\Addons\LicenseKey\Traits\LicenseTrait;
 use WPMVC\Addons\LicenseKey\Core\FullyLicensedBridge as Bridge;
+```
+Then add the following line inside the main class:
+```php
+class Main extends Bridge
+{
+    use LicenseTrait;
+
+    /********
+    YOUR CODE HERE
+    ********/
+}
 ```
 
 ## Hooks

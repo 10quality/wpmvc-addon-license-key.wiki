@@ -47,7 +47,7 @@ If using this addon on plugins. Make sure to add the `base_file` setting in the 
         'base'          => __DIR__ . '/../',
         'controllers'   => __DIR__ . '/../Controllers/',
         'views'         => __DIR__ . '/../../assets/views/',
-        'log'           => get_wp_home_path() . './wpmvc/log',
+        'log'           => WP_CONTENT . '/wpmvc/log',
         'base_file'     => 'your-plugin-folder-name/plugin.php',
 
     ],
@@ -61,7 +61,7 @@ Make sure to add the `root_folder` of your project in the paths list, like this:
         'base'          => __DIR__ . '/../',
         'controllers'   => __DIR__ . '/../Controllers/',
         'views'         => __DIR__ . '/../../assets/views/',
-        'log'           => get_wp_home_path() . './wpmvc/log',
+        'log'           => WP_CONTENT . '/wpmvc/log',
         'root_folder'   => 'your-projects-folder-name',
 
     ],

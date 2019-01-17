@@ -75,3 +75,28 @@ At your project's configuration file `app\config\app.php`, add these new setting
     ],
 ```
 This option will be set to `true` when updated. Name it with a unique name.
+
+
+### Renew and extend notifications
+
+------------
+**THIS FEATURE IS ONLY AVAILABLE WITH THE [EXTENDED PLUGIN](https://www.10quality.com/product/woocommerce-license-keys/).**
+------------
+
+To add Wordpress notices notifying the expiry of the product, at your project's configuration file `app\config\app.php`, add these new settings:
+```php
+    'license_notices' => [
+        'enabled'           => true,
+        'cart_url'          => 'http://localhost/wordpress/cart/',
+        'extend_interval'   => '-1 month',
+    ],
+```
+
+You can turn on/off the notices with the `enabled` flag, the `cart_url` should be the url pointing to your cart and the `extend_interval` should indicate the interval in which the extend notice should be come visible.
+
+`extend_interval` with value set to `-1 month` will display the notice 1 month prior expiring.
+`extend_interval` with value set to `-15 day` will display the notice 15 days prior expiring.
+
+### Language files
+
+Requires the `root_folder` to be setup.

@@ -76,6 +76,27 @@ At your project's configuration file `app\config\app.php`, add these new setting
 ```
 This option will be set to `true` when updated. Name it with a unique name.
 
+### Connection retries
+
+This addon allows for validation retries against the API in case of connection to server failed.
+
+At your project's configuration file `app\config\app.php`, add these new settings:
+```php
+    'license_api' => [
+        'name'          => 'PRODUCT NAME'
+        'url'           => 'http://your-store.com/wp-admin/admin-ajax.php',
+        'store_code'    => 'YOUR STORE CODE',
+        'sku'           => 'PRODUCT SKU',
+        'frequency'     => null,
+        'option_name'   => 'WORDPRESS OPTION NAME OF CHOICE'
+
+        'allow_retry'    => 0,
+        'retry_attempts' => 3,
+        'retry_frequency' => '+30 minute',
+    ],
+```
+
+By default retries are turned on, set to `2` attempts on a `+1 hour` frequency.
 
 ### Renew and extend notifications
 

@@ -26,7 +26,7 @@ At your project's configuration file `app\config\app.php`, add this to the addon
 At your project's configuration file `app\config\app.php`, add these new settings:
 ```php
     'license_api' => [
-        'name'          => 'PRODUCT NAME'
+        'name'          => 'PRODUCT NAME',
         'url'           => 'http://your-store.com/wp-admin/admin-ajax.php',
         'store_code'    => 'YOUR STORE CODE',
         'sku'           => 'PRODUCT SKU',

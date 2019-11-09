@@ -54,29 +54,23 @@ If using this addon on plugins. Make sure to add the `base_file` setting in the 
 ```
 
 ### For automatic updates
-Make sure to add the `root_folder` of your project in the paths list, like this:
-```php
-    'paths' => [
 
-        'base'          => __DIR__ . '/../',
-        'controllers'   => __DIR__ . '/../Controllers/',
-        'views'         => __DIR__ . '/../../assets/views/',
-        'log'           => WP_CONTENT . '/wpmvc/log',
-        'root_folder'   => 'your-projects-folder-name',
+The addon will automatically process your updates if your license key product includes the downloadable information in your API.
 
-    ],
-```
-If your project is located at `wp-content/plugins/my-plugin` the root folder would be `my-plugin`. If your project is located at `wp-content/themes/my-theme` the root folder would be `my-theme`. See [details](https://github.com/10quality/wpmvc-addon-updater/wiki/Setup).
+The following are OPTIONAL settings that you can add in your the configuration file:
 
-At your project's configuration file `app\config\app.php`, add these new settings:
 ```php
     'updater' => [
-        'option'   => 'WORDPRESS OPTION NAME'
+        'icon_asset'     => 'img/icon.php',
+        'change_log_url' => 'http://your-domain.com/change-log-web-page/',
     ],
 ```
-This option will be set to `true` when updated. Name it with a unique name.
+
+The `icon_asset` is the relative path where the icon is located within the `/assets` folder (supported formats are PNG, JPG and SVG). The `change_log_url` is the external URL where you keep track of changes or other project information.
 
 ### Connection retries
+
+*DEPRECATED DUE TO NOT FOLLOWING WP STANDARDS*
 
 This addon allows for validation retries against the API in case of connection to server failed.
 

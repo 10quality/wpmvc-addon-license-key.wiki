@@ -54,7 +54,6 @@ If using this addon on plugins. Make sure to add the `base_file` setting in the 
 ```
 
 ### For automatic updates
-
 The addon will automatically process your updates if your license key product includes the downloadable information in your API.
 
 The following are OPTIONAL settings that you can add in your the configuration file:
@@ -68,29 +67,30 @@ The following are OPTIONAL settings that you can add in your the configuration f
 
 The `icon_asset` is the relative path where the icon is located within the `/assets` folder (supported formats are PNG, JPG and SVG). The `change_log_url` is the external URL where you keep track of changes or other project information.
 
-### Connection retries
+### API Handler
+By default "**WP Ajax**" will be used as the handler. To change this, simply specify it at the `license_api` configurations, like in the following example:
 
-*DEPRECATED DUE TO NOT FOLLOWING WP STANDARDS*
-
-This addon allows for validation retries against the API in case of connection to server failed.
-
-At your project's configuration file `app\config\app.php`, add these new settings:
 ```php
     'license_api' => [
         'name'          => 'PRODUCT NAME'
-        'url'           => 'http://your-store.com/wp-admin/admin-ajax.php',
+        'url'           => 'http://your-store.com',
         'store_code'    => 'YOUR STORE CODE',
         'sku'           => 'PRODUCT SKU',
         'frequency'     => null,
         'option_name'   => 'WORDPRESS OPTION NAME OF CHOICE'
-
-        'allow_retry'    => 0,
-        'retry_attempts' => 3,
-        'retry_frequency' => '+30 minute',
+        'handler'       => 'wp_rest',
     ],
 ```
 
-By default retries are turned on, set to `2` attempts on a `+1 hour` frequency.
+#### Wordpress REST API
+
+At the `license_api` configuration settings, set the handler as `wp_rest` and make sure the `url` is your base domain url (without `/wp-admin/admin-ajax.php`).
+
+### Connection retries
+
+*DEPRECATED DUE TO NOT FOLLOWING WP STANDARDS*
+
+*See this article history for more information.*
 
 ### Renew and extend notifications
 

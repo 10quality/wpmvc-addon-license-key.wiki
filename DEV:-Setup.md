@@ -49,6 +49,7 @@ If using this addon on plugins. Make sure to add the `base_file` setting in the 
         'views'         => __DIR__ . '/../../assets/views/',
         'log'           => WP_CONTENT . '/wpmvc/log',
         'base_file'     => 'your-plugin-folder-name/plugin.php',
+        'root_folder'   => 'your-plugin-folder-name',
 
     ],
 ```

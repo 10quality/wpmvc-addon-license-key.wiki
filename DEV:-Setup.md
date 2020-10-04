@@ -76,8 +76,6 @@ By default "**WP Ajax**" will be used as the handler. To change this, simply spe
         'name'          => 'PRODUCT NAME'
         'url'           => 'http://your-store.com',
         'store_code'    => 'YOUR STORE CODE',
-        'sku'           => 'PRODUCT SKU',
-        'frequency'     => null,
         'option_name'   => 'WORDPRESS OPTION NAME OF CHOICE'
         'handler'       => 'wp_rest',
     ],
@@ -87,15 +85,26 @@ By default "**WP Ajax**" will be used as the handler. To change this, simply spe
 
 At the `license_api` configuration settings, set the handler as `wp_rest` and make sure the `url` is your base domain url (without `/wp-admin/admin-ajax.php`).
 
-### Connection retries
+------------
+### Access Token
+**THIS FEATURE IS ONLY AVAILABLE WITH THE [EXTENDED PLUGIN](https://www.10quality.com/product/woocommerce-license-keys/).**
+------------
 
-*DEPRECATED DUE TO NOT FOLLOWING WP STANDARDS*
+To enable the access token authorization flow, simply specify it at the `license_api` configurations using the `use_token` setting, like in the following example:
 
-*See this article history for more information.*
-
-### Renew and extend notifications
+```php
+    'license_api' => [
+        'name'          => 'PRODUCT NAME'
+        'url'           => 'http://your-store.com',
+        'store_code'    => 'YOUR STORE CODE',
+        'option_name'   => 'WORDPRESS OPTION NAME OF CHOICE'
+        'handler'       => 'wp_rest',
+        'use_token'     => true,
+    ],
+```
 
 ------------
+### Renew and extend notifications
 **THIS FEATURE IS ONLY AVAILABLE WITH THE [EXTENDED PLUGIN](https://www.10quality.com/product/woocommerce-license-keys/).**
 ------------
 
@@ -108,7 +117,7 @@ To add Wordpress notices notifying the expiry of the product, at your project's 
     ],
 ```
 
-You can turn on/off the notices with the `enabled` flag, the `cart_url` should be the url pointing to your cart and the `extend_interval` should indicate the interval in which the extend notice should be come visible.
+You can turn on/off the notices with the `enabled` flag, the `cart_url` should be the url pointing to your cart and the `extend_interval` should indicate the interval in which the extended notice should become visible.
 
 `extend_interval` with value set to `-1 month` will display the notice 1 month prior expiring.
 `extend_interval` with value set to `-15 day` will display the notice 15 days prior expiring.

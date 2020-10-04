@@ -52,8 +52,7 @@ class SampleController extends Controller
      */
     public function example()
     {
-        global $myproject;
-        if ( $myproject->is_valid ) {
+        if ( get_bridge( 'MyNamespace' )->is_valid ) {
             // Access restricted code
         }
     }

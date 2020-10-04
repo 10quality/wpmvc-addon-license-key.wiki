@@ -43,7 +43,7 @@ class Main extends Bridge
 }
 ```
 
-Sample within the a controller:
+Sample within a controller:
 ```php
 class SampleController extends Controller
 {
